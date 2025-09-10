@@ -89,7 +89,8 @@ const Footer: React.FC<FooterProps> = ({ onPageChange }) => {
               </div> */}
               <div className="flex items-center">
                 <Mail className="h-4 w-4 text-blue-300 mr-3 flex-shrink-0" />
-                <span className="text-blue-200 text-sm">info@fortifycloudsolutions.com</span>
+                <span className="text-blue-200 text-sm">hr@fortifycloudsolutions.com</span>
+               
               </div>
             </div>
           </div>
@@ -105,14 +106,14 @@ const Footer: React.FC<FooterProps> = ({ onPageChange }) => {
                 <Linkedin className="h-5 w-5" />
               </a>
               <a
-                href="mailto:info@fortifycloudsolutions.com"
+                href="mailto:hr@fortifycloudsolutions.com"
                 className="bg-blue-800 p-3 rounded-lg hover:bg-blue-700 transition-colors duration-200"
               >
                 <Mail className="h-5 w-5" />
               </a>
 
               <a
-                href="mailto:info@fortifycloudsolutions.com"
+                href="mailto:hr@fortifycloudsolutions.com"
                 className="bg-blue-800 p-3 rounded-lg hover:bg-blue-700 transition-colors duration-200"
               >
                 <Twitter className="h-5 w-5" />
@@ -125,7 +126,7 @@ const Footer: React.FC<FooterProps> = ({ onPageChange }) => {
         <div className="border-t border-blue-800 mt-8 pt-8">
           <div className="flex flex-col md:flex-row justify-between items-center">
             <p className="text-blue-200 text-sm">
-              © 2024 Fortify Cloud Solutions. All rights reserved.
+              © 2025 Fortify Cloud Solutions. All rights reserved.
             </p>
             <p className="text-blue-200 text-sm mt-2 md:mt-0">
               Innovate, Implement, Support
