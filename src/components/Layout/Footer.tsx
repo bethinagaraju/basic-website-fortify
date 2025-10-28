@@ -72,7 +72,7 @@ const Footer: React.FC<FooterProps> = ({ onPageChange }) => {
               <div className="flex items-center">
                 <Phone className="h-4 w-4 text-blue-300 mr-3 flex-shrink-0" />
                 <div>
-                <span className="text-blue-200 text-sm">+91 73537 60071</span>
+                <span className="text-blue-200 text-sm">+91 94404 26241</span>
                 <br/>
                 <span className="text-blue-200 text-sm">+91 95383 62440</span>
                 <br/>
